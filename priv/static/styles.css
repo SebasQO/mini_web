@@ -1,0 +1,85 @@
+/* ==========================================================================
+   CSS minimalista para el CV/portafolio con paleta oscura
+   ========================================================================== */
+
+:root {
+  --bg: #0f172a;      /* slate-900 */
+  --panel: #111827;   /* gray-900 */
+  --text: #e5e7eb;    /* gray-200 */
+  --muted: #9ca3af;   /* gray-400 */
+  --brand: #22d3ee;   /* cyan-400 */
+  --accent: #a78bfa;  /* violet-400 */
+  --card: #1f2937;    /* gray-800 */
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto,
+               "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif;
+}
+
+a { color: var(--brand); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+.site-header, .site-footer {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 14px 18px; background: var(--panel); border-bottom: 1px solid #232a3a;
+}
+.site-footer { border-top: 1px solid #232a3a; border-bottom: none; justify-content: center; }
+
+.brand { font-weight: 700; color: var(--accent); }
+.site-header nav a { margin-left: 12px; }
+
+.container {
+  max-width: 920px;
+  margin: 28px auto;
+  padding: 0 16px;
+}
+
+.panel {
+  background: var(--panel);
+  border: 1px solid #1e293b;
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.role { color: var(--muted); margin-top: -6px; }
+.summary { margin: 12px 0 16px; line-height: 1.6; }
+
+.nav a {
+  display: inline-block;
+  margin-right: 10px;
+  background: var(--card);
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #2a3447;
+}
+.nav a:hover { background: #253044; }
+
+h1, h2, h3 { margin: 0 0 10px; }
+.list { padding-left: 18px; }
+.list li { margin: 6px 0; }
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 14px;
+  margin-top: 12px;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid #273248;
+  border-radius: 10px;
+  padding: 14px;
+}
+
+.contact { list-style: none; padding: 0; }
+.contact li { margin: 8px 0; }
+
+.back { display: inline-block; margin-top: 14px; }
